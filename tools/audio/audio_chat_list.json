@@ -1,0 +1,386 @@
+[
+  [
+    "Comment tu t'appelles ?",
+    "audio_chat_1_1.mp3"
+  ],
+  [
+    "Je m'appelle Pierre.",
+    "audio_chat_1_2.mp3"
+  ],
+  [
+    "Tu as quel âge ?",
+    "audio_chat_2_1.mp3"
+  ],
+  [
+    "J'ai vingt ans.",
+    "audio_chat_2_2.mp3"
+  ],
+  [
+    "Où habites-tu ?",
+    "audio_chat_3_1.mp3"
+  ],
+  [
+    "J'habite à Lyon.",
+    "audio_chat_3_2.mp3"
+  ],
+  [
+    "Tu es français ?",
+    "audio_chat_4_1.mp3"
+  ],
+  [
+    "Non, je suis italien.",
+    "audio_chat_4_2.mp3"
+  ],
+  [
+    "Comment ça va ?",
+    "audio_chat_5_1.mp3"
+  ],
+  [
+    "Je vais très bien.",
+    "audio_chat_5_2.mp3"
+  ],
+  [
+    "Qui est-ce ?",
+    "audio_chat_6_1.mp3"
+  ],
+  [
+    "C'est mon ami Marc.",
+    "audio_chat_6_2.mp3"
+  ],
+  [
+    "Tu veux du café ?",
+    "audio_chat_7_1.mp3"
+  ],
+  [
+    "Oui, j'aime le café.",
+    "audio_chat_7_2.mp3"
+  ],
+  [
+    "Où est le pain ?",
+    "audio_chat_8_1.mp3"
+  ],
+  [
+    "Il est sur la table.",
+    "audio_chat_8_2.mp3"
+  ],
+  [
+    "Tu manges de la viande ?",
+    "audio_chat_9_1.mp3"
+  ],
+  [
+    "Non, je suis végétarien.",
+    "audio_chat_9_2.mp3"
+  ],
+  [
+    "Le gâteau est bon ?",
+    "audio_chat_10_1.mp3"
+  ],
+  [
+    "Oui, il est délicieux.",
+    "audio_chat_10_2.mp3"
+  ],
+  [
+    "Tu bois du thé ?",
+    "audio_chat_11_1.mp3"
+  ],
+  [
+    "Oui, je bois du thé noir.",
+    "audio_chat_11_2.mp3"
+  ],
+  [
+    "Où est le restaurant ?",
+    "audio_chat_12_1.mp3"
+  ],
+  [
+    "Il est près d'ici.",
+    "audio_chat_12_2.mp3"
+  ],
+  [
+    "À quelle heure tu te lèves ?",
+    "audio_chat_13_1.mp3"
+  ],
+  [
+    "Je me lève à sept heures.",
+    "audio_chat_13_2.mp3"
+  ],
+  [
+    "Tu prends une douche ?",
+    "audio_chat_14_1.mp3"
+  ],
+  [
+    "Oui, je prends une douche froide.",
+    "audio_chat_14_2.mp3"
+  ],
+  [
+    "Tu travailles aujourd'hui ?",
+    "audio_chat_15_1.mp3"
+  ],
+  [
+    "Non, je me repose.",
+    "audio_chat_15_2.mp3"
+  ],
+  [
+    "Où sont tes clés ?",
+    "audio_chat_16_1.mp3"
+  ],
+  [
+    "Je cherche mes clés.",
+    "audio_chat_16_2.mp3"
+  ],
+  [
+    "Tu écoutes la radio ?",
+    "audio_chat_17_1.mp3"
+  ],
+  [
+    "Oui, j'écoute les infos.",
+    "audio_chat_17_2.mp3"
+  ],
+  [
+    "Tu dors bien ?",
+    "audio_chat_18_1.mp3"
+  ],
+  [
+    "Oui, je dors beaucoup.",
+    "audio_chat_18_2.mp3"
+  ],
+  [
+    "Où est la gare ?",
+    "audio_chat_19_1.mp3"
+  ],
+  [
+    "C'est en face de la banque.",
+    "audio_chat_19_2.mp3"
+  ],
+  [
+    "Tu prends le bus ?",
+    "audio_chat_20_1.mp3"
+  ],
+  [
+    "Oui, je prends le numéro dix.",
+    "audio_chat_20_2.mp3"
+  ],
+  [
+    "Où est ton vélo ?",
+    "audio_chat_21_1.mp3"
+  ],
+  [
+    "Il est dans le garage.",
+    "audio_chat_21_2.mp3"
+  ],
+  [
+    "Le train arrive quand ?",
+    "audio_chat_22_1.mp3"
+  ],
+  [
+    "Il arrive à midi.",
+    "audio_chat_22_2.mp3"
+  ],
+  [
+    "Tu as ton billet ?",
+    "audio_chat_23_1.mp3"
+  ],
+  [
+    "Oui, j'ai mon billet.",
+    "audio_chat_23_2.mp3"
+  ],
+  [
+    "Où est l'aéroport ?",
+    "audio_chat_24_1.mp3"
+  ],
+  [
+    "Il est loin d'ici.",
+    "audio_chat_24_2.mp3"
+  ],
+  [
+    "Où est ta chambre ?",
+    "audio_chat_25_1.mp3"
+  ],
+  [
+    "Elle est au premier étage.",
+    "audio_chat_25_2.mp3"
+  ],
+  [
+    "La cuisine est grande ?",
+    "audio_chat_26_1.mp3"
+  ],
+  [
+    "Oui, elle est très claire.",
+    "audio_chat_26_2.mp3"
+  ],
+  [
+    "Tu ouvres la fenêtre ?",
+    "audio_chat_27_1.mp3"
+  ],
+  [
+    "Oui, il fait chaud.",
+    "audio_chat_27_2.mp3"
+  ],
+  [
+    "Où est la télé ?",
+    "audio_chat_28_1.mp3"
+  ],
+  [
+    "Elle est dans le salon.",
+    "audio_chat_28_2.mp3"
+  ],
+  [
+    "Tu ranges ta chambre ?",
+    "audio_chat_29_1.mp3"
+  ],
+  [
+    "Oui, je range tout.",
+    "audio_chat_29_2.mp3"
+  ],
+  [
+    "Le jardin est beau ?",
+    "audio_chat_30_1.mp3"
+  ],
+  [
+    "Oui, j'aime les fleurs.",
+    "audio_chat_30_2.mp3"
+  ],
+  [
+    "Tu as mal où ?",
+    "audio_chat_31_1.mp3"
+  ],
+  [
+    "J'ai mal au dos.",
+    "audio_chat_31_2.mp3"
+  ],
+  [
+    "Tu es malade ?",
+    "audio_chat_32_1.mp3"
+  ],
+  [
+    "Oui, j'ai la grippe.",
+    "audio_chat_32_2.mp3"
+  ],
+  [
+    "Où est le médecin ?",
+    "audio_chat_33_1.mp3"
+  ],
+  [
+    "Il arrive bientôt.",
+    "audio_chat_33_2.mp3"
+  ],
+  [
+    "Tu prends un médicament ?",
+    "audio_chat_34_1.mp3"
+  ],
+  [
+    "Oui, je prends du sirop.",
+    "audio_chat_34_2.mp3"
+  ],
+  [
+    "Tu vas mieux ?",
+    "audio_chat_35_1.mp3"
+  ],
+  [
+    "Oui, je me sens bien.",
+    "audio_chat_35_2.mp3"
+  ],
+  [
+    "Tu as de la fièvre ?",
+    "audio_chat_36_1.mp3"
+  ],
+  [
+    "Non, je n'ai pas de fièvre.",
+    "audio_chat_36_2.mp3"
+  ],
+  [
+    "Où travailles-tu ?",
+    "audio_chat_37_1.mp3"
+  ],
+  [
+    "Je travaille dans un bureau.",
+    "audio_chat_37_2.mp3"
+  ],
+  [
+    "Tu aimes ton travail ?",
+    "audio_chat_38_1.mp3"
+  ],
+  [
+    "Oui, c'est intéressant.",
+    "audio_chat_38_2.mp3"
+  ],
+  [
+    "Tu parles français au travail ?",
+    "audio_chat_39_1.mp3"
+  ],
+  [
+    "Oui, je parle un peu.",
+    "audio_chat_39_2.mp3"
+  ],
+  [
+    "Tu as une réunion ?",
+    "audio_chat_40_1.mp3"
+  ],
+  [
+    "Oui, elle commence à dix heures.",
+    "audio_chat_40_2.mp3"
+  ],
+  [
+    "Tu cherches un emploi ?",
+    "audio_chat_41_1.mp3"
+  ],
+  [
+    "Oui, je regarde les annonces.",
+    "audio_chat_41_2.mp3"
+  ],
+  [
+    "Ton patron est sympa ?",
+    "audio_chat_42_1.mp3"
+  ],
+  [
+    "Oui, il est très gentil.",
+    "audio_chat_42_2.mp3"
+  ],
+  [
+    "Tu fais du sport ?",
+    "audio_chat_43_1.mp3"
+  ],
+  [
+    "Oui, je joue au tennis.",
+    "audio_chat_43_2.mp3"
+  ],
+  [
+    "Tu regardes un film ?",
+    "audio_chat_44_1.mp3"
+  ],
+  [
+    "Oui, je regarde une comédie.",
+    "audio_chat_44_2.mp3"
+  ],
+  [
+    "Où vas-tu ce weekend ?",
+    "audio_chat_45_1.mp3"
+  ],
+  [
+    "Je vais à la plage.",
+    "audio_chat_45_2.mp3"
+  ],
+  [
+    "Tu lis ce livre ?",
+    "audio_chat_46_1.mp3"
+  ],
+  [
+    "Oui, il est passionnant.",
+    "audio_chat_46_2.mp3"
+  ],
+  [
+    "Tu joues de la guitare ?",
+    "audio_chat_47_1.mp3"
+  ],
+  [
+    "Non, je joue du piano.",
+    "audio_chat_47_2.mp3"
+  ],
+  [
+    "Tu aimes voyager ?",
+    "audio_chat_48_1.mp3"
+  ],
+  [
+    "Oui, j'aime visiter Paris.",
+    "audio_chat_48_2.mp3"
+  ]
+]

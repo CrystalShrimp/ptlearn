@@ -1,0 +1,8 @@
+{
+  "appId": "com.myname.frlearn",
+  "appName": "FrLearn",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

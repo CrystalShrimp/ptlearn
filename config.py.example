@@ -1,0 +1,14 @@
+# 配置文件示例
+# 请将其复制并重命名为 config.py，并根据你的本地路径进行修改
+
+# 音频数据存放路径
+AUDIO_CHAT_PATH = r'./assets/chat/audio'
+AUDIO_VOCAB_PATH = r'./assets/vocab/audio'
+AUDIO_MEME_PATH = r'./assets/meme/audio'
+AUDIO_DRILL_PATH = r'./assets/drill/audio'
+
+# 命名规则参考：
+# AUDIO_CHAT_PATH: 写在 log 结构体的 "audio" 属性里
+# AUDIO_VOCAB_PATH: audio_{word/phase}.mp3
+# AUDIO_MEME_PATH: audio_{word/phase}.mp3
+# AUDIO_DRILL_PATH: audio_{number}.mp3

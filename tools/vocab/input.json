@@ -1,0 +1,6140 @@
+{
+  "th01_social_m": [
+    [
+      "le nom",
+      "avoir le nom",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "name"
+      ]
+    ],
+    [
+      "le prénom",
+      "écrire le prénom",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "write",
+        "NaN",
+        "first name"
+      ]
+    ],
+    [
+      "le pays",
+      "visiter le pays",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "country"
+      ]
+    ],
+    [
+      "le travail",
+      "chercher le travail",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look for",
+        "NaN",
+        "job"
+      ]
+    ],
+    [
+      "le frère",
+      "appeler le frère",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "call",
+        "NaN",
+        "brother"
+      ]
+    ],
+    [
+      "le père",
+      "aimer le père",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "love",
+        "NaN",
+        "father"
+      ]
+    ],
+    [
+      "le fils",
+      "voir le fils",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "see",
+        "NaN",
+        "son"
+      ]
+    ],
+    [
+      "le mari",
+      "présenter le mari",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "introduce",
+        "NaN",
+        "husband"
+      ]
+    ],
+    [
+      "le copain",
+      "inviter le copain",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "invite",
+        "NaN",
+        "friend (male)"
+      ]
+    ],
+    [
+      "le voisin",
+      "rencontrer le voisin",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "meet",
+        "NaN",
+        "neighbor (male)"
+      ]
+    ],
+    [
+      "le collègue",
+      "aider le collègue",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "help",
+        "NaN",
+        "colleague (male)"
+      ]
+    ],
+    [
+      "le caractère",
+      "décrire le caractère",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "describe",
+        "NaN",
+        "character"
+      ]
+    ],
+    [
+      "le sourire",
+      "avoir le sourire",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "smile"
+      ]
+    ],
+    [
+      "le regard",
+      "comprendre le regard",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "understand",
+        "NaN",
+        "look/gaze"
+      ]
+    ],
+    [
+      "le visage",
+      "laver le visage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wash",
+        "NaN",
+        "face"
+      ]
+    ],
+    [
+      "le nez",
+      "toucher le nez",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "touch",
+        "NaN",
+        "nose"
+      ]
+    ],
+    [
+      "le cheveu",
+      "brosser le cheveu",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "brush",
+        "NaN",
+        "hair (a strand)"
+      ]
+    ],
+    [
+      "le style",
+      "changer le style",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "change",
+        "NaN",
+        "style"
+      ]
+    ],
+    [
+      "le loisir",
+      "partager le loisir",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "share",
+        "NaN",
+        "hobby"
+      ]
+    ],
+    [
+      "le restaurant",
+      "choisir le restaurant",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "restaurant"
+      ]
+    ],
+    [
+      "le bras",
+      "lever le bras",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "raise",
+        "NaN",
+        "arm"
+      ]
+    ],
+    [
+      "le doigt",
+      "montrer le doigt",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "point",
+        "NaN",
+        "finger"
+      ]
+    ],
+    [
+      "le sac",
+      "porter le sac",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "carry",
+        "NaN",
+        "bag"
+      ]
+    ],
+    [
+      "le téléphone",
+      "utiliser le téléphone",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "phone"
+      ]
+    ],
+    [
+      "le livre",
+      "lire le livre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "read",
+        "NaN",
+        "book"
+      ]
+    ],
+    [
+      "le garçon",
+      "voir le garçon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "see",
+        "the",
+        "boy"
+      ]
+    ],
+    [
+      "le professeur",
+      "écouter le professeur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "listen to",
+        "the",
+        "teacher"
+      ]
+    ],
+    [
+      "le docteur",
+      "appeler le docteur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "call",
+        "the",
+        "doctor"
+      ]
+    ],
+    [
+      "le chef",
+      "respecter le chef",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "respect",
+        "the",
+        "boss"
+      ]
+    ],
+    [
+      "le client",
+      "servir le client",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "serve",
+        "the",
+        "client"
+      ]
+    ],
+    [
+      "le ami",
+      "inviter le ami",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "invite",
+        "the",
+        "friend"
+      ]
+    ],
+    [
+      "le cousin",
+      "visiter le cousin",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "the",
+        "cousin"
+      ]
+    ],
+    [
+      "le oncle",
+      "aider le oncle",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "help",
+        "the",
+        "uncle"
+      ]
+    ],
+    [
+      "le grand-père",
+      "aimer le grand-père",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "love",
+        "the",
+        "grandfather"
+      ]
+    ],
+    [
+      "le beau-frère",
+      "rencontrer le beau-frère",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "meet",
+        "the",
+        "brother-in-law"
+      ]
+    ],
+    [
+      "le fils unique",
+      "être le fils unique",
+      [
+        "v",
+        "NaN",
+        "adj",
+        "n"
+      ],
+      [
+        "be",
+        "the",
+        "only",
+        "son"
+      ]
+    ]
+  ],
+  "th01_social_f": [
+    [
+      "la mère",
+      "aimer la mère",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "love",
+        "NaN",
+        "mother"
+      ]
+    ],
+    [
+      "la sœur",
+      "avoir une sœur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "a",
+        "sister"
+      ]
+    ],
+    [
+      "la fille",
+      "être une fille",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "be",
+        "a",
+        "girl/daughter"
+      ]
+    ],
+    [
+      "la tante",
+      "visiter la tante",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "the",
+        "aunt"
+      ]
+    ],
+    [
+      "la cousine",
+      "appeler la cousine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "call",
+        "the",
+        "cousin (f)"
+      ]
+    ],
+    [
+      "la grand-mère",
+      "adorer la grand-mère",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "adore",
+        "the",
+        "grandmother"
+      ]
+    ],
+    [
+      "la femme",
+      "rencontrer la femme",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "meet",
+        "the",
+        "woman/wife"
+      ]
+    ],
+    [
+      "la copine",
+      "inviter la copine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "invite",
+        "the",
+        "friend (f)"
+      ]
+    ],
+    [
+      "la voisine",
+      "saluer la voisine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "greet",
+        "the",
+        "neighbor (f)"
+      ]
+    ],
+    [
+      "la collègue",
+      "aider la collègue",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "help",
+        "the",
+        "colleague (f)"
+      ]
+    ],
+    [
+      "la personnalité",
+      "avoir une bonne personnalité",
+      [
+        "v",
+        "NaN",
+        "adj",
+        "n"
+      ],
+      [
+        "have",
+        "a",
+        "good",
+        "personality"
+      ]
+    ],
+    [
+      "la patience",
+      "manquer de patience",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "lack",
+        "of",
+        "patience"
+      ]
+    ],
+    [
+      "la gentillesse",
+      "montrer la gentillesse",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "show",
+        "the",
+        "kindness"
+      ]
+    ],
+    [
+      "la timidité",
+      "vaincre la timidité",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "overcome",
+        "the",
+        "shyness"
+      ]
+    ],
+    [
+      "la chevelure",
+      "avoir une longue chevelure",
+      [
+        "v",
+        "NaN",
+        "adj",
+        "n"
+      ],
+      [
+        "have",
+        "a",
+        "long",
+        "hair"
+      ]
+    ],
+    [
+      "la bouche",
+      "ouvrir la bouche",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "the",
+        "mouth"
+      ]
+    ],
+    [
+      "la main",
+      "tendre la main",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "hold out",
+        "the",
+        "hand"
+      ]
+    ],
+    [
+      "la voix",
+      "entendre la voix",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "hear",
+        "the",
+        "voice"
+      ]
+    ],
+    [
+      "la famille",
+      "aimer la famille",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "love",
+        "the",
+        "family"
+      ]
+    ],
+    [
+      "la maison",
+      "quitter la maison",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "leave",
+        "the",
+        "house/home"
+      ]
+    ],
+    [
+      "la nièce",
+      "présenter la nièce",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "introduce",
+        "the",
+        "niece"
+      ]
+    ],
+    [
+      "la beauté",
+      "admirer la beauté",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "admire",
+        "the",
+        "beauty"
+      ]
+    ],
+    [
+      "la jeunesse",
+      "regretter la jeunesse",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "miss",
+        "the",
+        "youth"
+      ]
+    ],
+    [
+      "la silhouette",
+      "avoir une belle silhouette",
+      [
+        "v",
+        "NaN",
+        "adj",
+        "n"
+      ],
+      [
+        "have",
+        "a",
+        "beautiful",
+        "silhouette"
+      ]
+    ],
+    [
+      "la peau",
+      "prendre soin de la peau",
+      [
+        "v",
+        "NaN",
+        "n",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "care",
+        "of",
+        "the",
+        "skin"
+      ]
+    ]
+  ],
+  "th02_food_m": [
+    [
+      "le pain",
+      "acheter du pain",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "some",
+        "bread"
+      ]
+    ],
+    [
+      "le fromage",
+      "couper le fromage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "cut",
+        "the",
+        "cheese"
+      ]
+    ],
+    [
+      "le gâteau",
+      "faire un gâteau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "make",
+        "a",
+        "cake"
+      ]
+    ],
+    [
+      "le café",
+      "boire du café",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "drink",
+        "some",
+        "coffee"
+      ]
+    ],
+    [
+      "le sucre",
+      "ajouter du sucre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "add",
+        "some",
+        "sugar"
+      ]
+    ],
+    [
+      "le marché",
+      "visiter le marché",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "the",
+        "market"
+      ]
+    ],
+    [
+      "le restaurant",
+      "choisir un restaurant",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "a",
+        "restaurant"
+      ]
+    ],
+    [
+      "le menu",
+      "lire le menu",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "read",
+        "the",
+        "menu"
+      ]
+    ],
+    [
+      "le supermarché",
+      "trouver un supermarché",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "find",
+        "a",
+        "supermarket"
+      ]
+    ],
+    [
+      "le caddie",
+      "pousser le caddie",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "push",
+        "the",
+        "shopping cart"
+      ]
+    ],
+    [
+      "le yaourt",
+      "prendre un yaourt",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "a",
+        "yogurt"
+      ]
+    ],
+    [
+      "le sandwich",
+      "préparer un sandwich",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prepare",
+        "a",
+        "sandwich"
+      ]
+    ],
+    [
+      "le biscuit",
+      "manger un biscuit",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "eat",
+        "a",
+        "cookie"
+      ]
+    ],
+    [
+      "le chocolat",
+      "aimer le chocolat",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "like",
+        "the",
+        "chocolate"
+      ]
+    ],
+    [
+      "le repas",
+      "commander un repas",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "order",
+        "a",
+        "meal"
+      ]
+    ],
+    [
+      "le dessert",
+      "vouloir un dessert",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "want",
+        "a",
+        "dessert"
+      ]
+    ],
+    [
+      "le croissant",
+      "acheter un croissant",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "a",
+        "croissant"
+      ]
+    ],
+    [
+      "le jambon",
+      "mettre du jambon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "put",
+        "some",
+        "ham"
+      ]
+    ],
+    [
+      "le poivre",
+      "utiliser du poivre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "some",
+        "pepper"
+      ]
+    ],
+    [
+      "le four",
+      "allumer le four",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn on",
+        "the",
+        "oven"
+      ]
+    ],
+    [
+      "le déjeuner",
+      "finir le déjeuner",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "finish",
+        "the",
+        "lunch"
+      ]
+    ],
+    [
+      "le dîner",
+      "servir le dîner",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "serve",
+        "the",
+        "dinner"
+      ]
+    ],
+    [
+      "le goût",
+      "aimer le goût",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "like",
+        "the",
+        "taste"
+      ]
+    ],
+    [
+      "le prix",
+      "vérifier le prix",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "check",
+        "the",
+        "price"
+      ]
+    ],
+    [
+      "le service",
+      "évaluer le service",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "evaluate",
+        "the",
+        "service"
+      ]
+    ],
+    [
+      "le plat",
+      "goûter le plat",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "taste",
+        "the",
+        "dish"
+      ]
+    ],
+    [
+      "le client",
+      "accueillir le client",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "welcome",
+        "the",
+        "customer"
+      ]
+    ],
+    [
+      "le cuisinier",
+      "remercier le cuisinier",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "thank",
+        "the",
+        "cook"
+      ]
+    ],
+    [
+      "le sac",
+      "porter le sac",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "carry",
+        "the",
+        "bag"
+      ]
+    ]
+  ],
+  "th02_food_f": [
+    [
+      "la pomme",
+      "acheter la pomme",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "NaN",
+        "apple"
+      ]
+    ],
+    [
+      "la banane",
+      "manger la banane",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "eat",
+        "NaN",
+        "banana"
+      ]
+    ],
+    [
+      "la tomate",
+      "couper la tomate",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "cut",
+        "NaN",
+        "tomato"
+      ]
+    ],
+    [
+      "la carotte",
+      "éplucher la carotte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "peel",
+        "NaN",
+        "carrot"
+      ]
+    ],
+    [
+      "la salade",
+      "laver la salade",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wash",
+        "NaN",
+        "lettuce"
+      ]
+    ],
+    [
+      "la viande",
+      "cuisiner la viande",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "cook",
+        "NaN",
+        "meat"
+      ]
+    ],
+    [
+      "la poire",
+      "choisir la poire",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "pear"
+      ]
+    ],
+    [
+      "la fraise",
+      "acheter la fraise",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "NaN",
+        "strawberry"
+      ]
+    ],
+    [
+      "la boulangerie",
+      "visiter la boulangerie",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "bakery"
+      ]
+    ],
+    [
+      "la pâtisserie",
+      "aimer la pâtisserie",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "like",
+        "NaN",
+        "pastry shop"
+      ]
+    ],
+    [
+      "la cuisine",
+      "nettoyer la cuisine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "NaN",
+        "kitchen"
+      ]
+    ],
+    [
+      "la table",
+      "mettre la table",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "set",
+        "NaN",
+        "table"
+      ]
+    ],
+    [
+      "la chaise",
+      "déplacer la chaise",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "move",
+        "NaN",
+        "chair"
+      ]
+    ],
+    [
+      "la fourchette",
+      "utiliser la fourchette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "fork"
+      ]
+    ],
+    [
+      "la cuillère",
+      "prendre la cuillère",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "spoon"
+      ]
+    ],
+    [
+      "la nappe",
+      "changer la nappe",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "change",
+        "NaN",
+        "tablecloth"
+      ]
+    ],
+    [
+      "la recette",
+      "suivre la recette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "follow",
+        "NaN",
+        "recipe"
+      ]
+    ],
+    [
+      "la farine",
+      "mesurer la farine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "measure",
+        "NaN",
+        "flour"
+      ]
+    ],
+    [
+      "la confiture",
+      "étaler la confiture",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "spread",
+        "NaN",
+        "jam"
+      ]
+    ],
+    [
+      "la boisson",
+      "commander la boisson",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "order",
+        "NaN",
+        "drink"
+      ]
+    ],
+    [
+      "la soupe",
+      "manger la soupe",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "eat",
+        "NaN",
+        "soup"
+      ]
+    ],
+    [
+      "la baguette",
+      "couper la baguette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "cut",
+        "NaN",
+        "baguette"
+      ]
+    ],
+    [
+      "la tarte",
+      "faire la tarte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "make",
+        "NaN",
+        "pie"
+      ]
+    ],
+    [
+      "la pizza",
+      "commander la pizza",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "order",
+        "NaN",
+        "pizza"
+      ]
+    ],
+    [
+      "la glace",
+      "aimer la glace",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "like",
+        "NaN",
+        "ice cream"
+      ]
+    ],
+    [
+      "la sauce",
+      "goûter la sauce",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "taste",
+        "NaN",
+        "sauce"
+      ]
+    ],
+    [
+      "la note",
+      "payer la note",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "pay",
+        "NaN",
+        "bill"
+      ]
+    ],
+    [
+      "la crêpe",
+      "préparer la crêpe",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prepare",
+        "NaN",
+        "crepe"
+      ]
+    ]
+  ],
+  "th03_routine_m": [
+    [
+      "le réveil",
+      "régler le réveil",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "set",
+        "NaN",
+        "alarm clock"
+      ]
+    ],
+    [
+      "le lit",
+      "faire le lit",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "make",
+        "NaN",
+        "bed"
+      ]
+    ],
+    [
+      "le café",
+      "boire le café",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "drink",
+        "NaN",
+        "coffee"
+      ]
+    ],
+    [
+      "le journal",
+      "lire le journal",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "read",
+        "NaN",
+        "newspaper"
+      ]
+    ],
+    [
+      "le bain",
+      "prendre le bain",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "bath"
+      ]
+    ],
+    [
+      "le savon",
+      "utiliser le savon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "soap"
+      ]
+    ],
+    [
+      "le dentifrice",
+      "acheter le dentifrice",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "NaN",
+        "toothpaste"
+      ]
+    ],
+    [
+      "le peigne",
+      "chercher le peigne",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look for",
+        "NaN",
+        "comb"
+      ]
+    ],
+    [
+      "le miroir",
+      "regarder le miroir",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look at",
+        "NaN",
+        "mirror"
+      ]
+    ],
+    [
+      "le rasoir",
+      "nettoyer le rasoir",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "NaN",
+        "razor"
+      ]
+    ],
+    [
+      "le vêtement",
+      "choisir le vêtement",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "clothing"
+      ]
+    ],
+    [
+      "le pantalon",
+      "porter le pantalon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wear",
+        "NaN",
+        "pants"
+      ]
+    ],
+    [
+      "le manteau",
+      "enfiler le manteau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "put on",
+        "NaN",
+        "coat"
+      ]
+    ],
+    [
+      "le sac",
+      "ouvrir le sac",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "NaN",
+        "bag"
+      ]
+    ],
+    [
+      "le bus",
+      "attendre le bus",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "bus"
+      ]
+    ],
+    [
+      "le travail",
+      "commencer le travail",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "start",
+        "NaN",
+        "work"
+      ]
+    ],
+    [
+      "le déjeuner",
+      "commander le déjeuner",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "order",
+        "NaN",
+        "lunch"
+      ]
+    ],
+    [
+      "le dîner",
+      "cuisiner le dîner",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "cook",
+        "NaN",
+        "dinner"
+      ]
+    ],
+    [
+      "le week-end",
+      "profiter du week-end",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "enjoy",
+        "NaN",
+        "weekend"
+      ]
+    ],
+    [
+      "le petit-déjeuner",
+      "prendre le petit-déjeuner",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "breakfast"
+      ]
+    ],
+    [
+      "le repas",
+      "finir le repas",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "finish",
+        "NaN",
+        "meal"
+      ]
+    ],
+    [
+      "le soir",
+      "rentrer le soir",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "return",
+        "NaN",
+        "evening"
+      ]
+    ],
+    [
+      "le film",
+      "regarder le film",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "watch",
+        "NaN",
+        "movie"
+      ]
+    ],
+    [
+      "le marché",
+      "visiter le marché",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "market"
+      ]
+    ],
+    [
+      "le sport",
+      "faire du sport",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "do",
+        "NaN",
+        "sport"
+      ]
+    ],
+    [
+      "le sommeil",
+      "avoir le sommeil",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "sleep"
+      ]
+    ],
+    [
+      "le ménage",
+      "faire le ménage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "do",
+        "NaN",
+        "housework"
+      ]
+    ],
+    [
+      "le dimanche",
+      "visiter le dimanche",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "Sunday"
+      ]
+    ],
+    [
+      "le livre",
+      "lire le livre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "read",
+        "NaN",
+        "book"
+      ]
+    ],
+    [
+      "le téléphone",
+      "utiliser le téléphone",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "phone"
+      ]
+    ],
+    [
+      "le métro",
+      "attendre le métro",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "subway"
+      ]
+    ],
+    [
+      "le temps",
+      "gérer le temps",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "manage",
+        "NaN",
+        "time"
+      ]
+    ]
+  ],
+  "th03_routine_f": [
+    [
+      "la maison",
+      "quitter la maison",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "leave",
+        "NaN",
+        "house"
+      ]
+    ],
+    [
+      "la chambre",
+      "nettoyer la chambre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "NaN",
+        "bedroom"
+      ]
+    ],
+    [
+      "la douche",
+      "prendre une douche",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "shower"
+      ]
+    ],
+    [
+      "la serviette",
+      "prendre la serviette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "towel"
+      ]
+    ],
+    [
+      "la table",
+      "mettre la table",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "set",
+        "NaN",
+        "table"
+      ]
+    ],
+    [
+      "la porte",
+      "ouvrir la porte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "NaN",
+        "door"
+      ]
+    ],
+    [
+      "la fenêtre",
+      "fermer la fenêtre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "close",
+        "NaN",
+        "window"
+      ]
+    ],
+    [
+      "la lampe",
+      "allumer la lampe",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn on",
+        "NaN",
+        "lamp"
+      ]
+    ],
+    [
+      "la télévision",
+      "regarder la télévision",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "watch",
+        "NaN",
+        "television"
+      ]
+    ],
+    [
+      "la radio",
+      "écouter la radio",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "listen to",
+        "NaN",
+        "radio"
+      ]
+    ],
+    [
+      "la montre",
+      "regarder la montre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look at",
+        "NaN",
+        "watch"
+      ]
+    ],
+    [
+      "la semaine",
+      "planifier la semaine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "plan",
+        "NaN",
+        "week"
+      ]
+    ],
+    [
+      "la routine",
+      "suivre la routine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "follow",
+        "NaN",
+        "routine"
+      ]
+    ],
+    [
+      "l'activité",
+      "choisir une activité",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "activity"
+      ]
+    ],
+    [
+      "la journée",
+      "commencer la journée",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "start",
+        "NaN",
+        "day"
+      ]
+    ],
+    [
+      "la matinée",
+      "passer la matinée",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "spend",
+        "NaN",
+        "morning"
+      ]
+    ],
+    [
+      "la nuit",
+      "dormir la nuit",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "sleep",
+        "NaN",
+        "night"
+      ]
+    ],
+    [
+      "la fin",
+      "attendre la fin",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "end"
+      ]
+    ],
+    [
+      "la cuisine",
+      "préparer la cuisine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prepare",
+        "NaN",
+        "kitchen"
+      ]
+    ],
+    [
+      "la lessive",
+      "faire la lessive",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "do",
+        "NaN",
+        "laundry"
+      ]
+    ],
+    [
+      "la vaisselle",
+      "laver la vaisselle",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wash",
+        "NaN",
+        "dishes"
+      ]
+    ],
+    [
+      "la musique",
+      "aimer la musique",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "like",
+        "NaN",
+        "music"
+      ]
+    ],
+    [
+      "la promenade",
+      "faire la promenade",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "walk"
+      ]
+    ],
+    [
+      "la sieste",
+      "faire la sieste",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "nap"
+      ]
+    ],
+    [
+      "la soirée",
+      "passer la soirée",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "spend",
+        "NaN",
+        "evening"
+      ]
+    ],
+    [
+      "la tâche",
+      "finir la tâche",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "finish",
+        "NaN",
+        "task"
+      ]
+    ],
+    [
+      "la pause",
+      "prendre la pause",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "break"
+      ]
+    ],
+    [
+      "la détente",
+      "préférer la détente",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prefer",
+        "NaN",
+        "relaxation"
+      ]
+    ]
+  ],
+  "th04_transport_m": [
+    [
+      "le métro",
+      "prendre le métro",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "subway"
+      ]
+    ],
+    [
+      "le bus",
+      "attendre le bus",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "bus"
+      ]
+    ],
+    [
+      "le taxi",
+      "appeler le taxi",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "call",
+        "NaN",
+        "taxi"
+      ]
+    ],
+    [
+      "le train",
+      "prendre le train",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "train"
+      ]
+    ],
+    [
+      "le billet",
+      "acheter le billet",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "NaN",
+        "ticket"
+      ]
+    ],
+    [
+      "le guichet",
+      "aller au guichet",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "go to",
+        "the",
+        "ticket window"
+      ]
+    ],
+    [
+      "le plan",
+      "regarder le plan",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look at",
+        "NaN",
+        "map"
+      ]
+    ],
+    [
+      "le centre-ville",
+      "aller au centre-ville",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "go to",
+        "the",
+        "city center"
+      ]
+    ],
+    [
+      "le quartier",
+      "visiter le quartier",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "neighborhood"
+      ]
+    ],
+    [
+      "le carrefour",
+      "tourner au carrefour",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn at",
+        "the",
+        "intersection"
+      ]
+    ],
+    [
+      "le cinéma",
+      "aller au cinéma",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "go to",
+        "the",
+        "cinema"
+      ]
+    ],
+    [
+      "le restaurant",
+      "manger au restaurant",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "eat at",
+        "the",
+        "restaurant"
+      ]
+    ],
+    [
+      "le parking",
+      "chercher le parking",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look for",
+        "NaN",
+        "parking lot"
+      ]
+    ],
+    [
+      "le musée",
+      "aller au musée",
+      [
+        "v",
+        "prep",
+        "n"
+      ],
+      [
+        "go",
+        "to the",
+        "museum"
+      ]
+    ],
+    [
+      "le supermarché",
+      "aller au supermarché",
+      [
+        "v",
+        "prep",
+        "n"
+      ],
+      [
+        "go",
+        "to the",
+        "supermarket"
+      ]
+    ],
+    [
+      "le pont",
+      "passer le pont",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "cross",
+        "NaN",
+        "bridge"
+      ]
+    ],
+    [
+      "le rond-point",
+      "tourner au rond-point",
+      [
+        "v",
+        "prep",
+        "n"
+      ],
+      [
+        "turn",
+        "at the",
+        "roundabout"
+      ]
+    ],
+    [
+      "le terminus",
+      "descendre au terminus",
+      [
+        "v",
+        "prep",
+        "n"
+      ],
+      [
+        "get off",
+        "at the",
+        "terminus"
+      ]
+    ],
+    [
+      "le trajet",
+      "expliquer le trajet",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "explain",
+        "NaN",
+        "route"
+      ]
+    ],
+    [
+      "le vélo",
+      "louer le vélo",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "rent",
+        "NaN",
+        "bicycle"
+      ]
+    ],
+    [
+      "le trottoir",
+      "marcher sur le trottoir",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "walk",
+        "on",
+        "the",
+        "sidewalk"
+      ]
+    ],
+    [
+      "le feu",
+      "attendre le feu vert",
+      [
+        "v",
+        "NaN",
+        "n",
+        "adj"
+      ],
+      [
+        "wait for",
+        "the",
+        "light",
+        "green"
+      ]
+    ],
+    [
+      "le panneau",
+      "regarder le panneau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look at",
+        "the",
+        "sign"
+      ]
+    ],
+    [
+      "le passage",
+      "traverser le passage piéton",
+      [
+        "v",
+        "NaN",
+        "n",
+        "adj"
+      ],
+      [
+        "cross",
+        "the",
+        "crossing",
+        "pedestrian"
+      ]
+    ],
+    [
+      "le centre",
+      "aller au centre-ville",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "go",
+        "to the",
+        "downtown"
+      ]
+    ],
+    [
+      "le magasin",
+      "chercher le magasin",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look for",
+        "the",
+        "store"
+      ]
+    ],
+    [
+      "le bureau",
+      "travailler au bureau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "work",
+        "at the",
+        "office"
+      ]
+    ]
+  ],
+  "th04_transport_f": [
+    [
+      "la banlieue",
+      "habiter en banlieue",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "live",
+        "in",
+        "the suburbs"
+      ]
+    ],
+    [
+      "la station",
+      "chercher la station",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look for",
+        "the",
+        "station"
+      ]
+    ],
+    [
+      "la sortie",
+      "prendre la sortie",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "the",
+        "exit"
+      ]
+    ],
+    [
+      "la voiture",
+      "conduire la voiture",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "drive",
+        "the",
+        "car"
+      ]
+    ],
+    [
+      "la moto",
+      "garer la moto",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "park",
+        "the",
+        "motorcycle"
+      ]
+    ],
+    [
+      "la bicyclette",
+      "louer la bicyclette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "rent",
+        "the",
+        "bicycle"
+      ]
+    ],
+    [
+      "la trottinette",
+      "essayer la trottinette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "try",
+        "the",
+        "scooter"
+      ]
+    ],
+    [
+      "la ligne",
+      "attendre la ligne",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "the",
+        "line"
+      ]
+    ],
+    [
+      "la direction",
+      "demander la direction",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "ask for",
+        "the",
+        "direction"
+      ]
+    ],
+    [
+      "la carte",
+      "montrer la carte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "show",
+        "the",
+        "map"
+      ]
+    ],
+    [
+      "la porte",
+      "ouvrir la porte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "the",
+        "door"
+      ]
+    ],
+    [
+      "la fenêtre",
+      "fermer la fenêtre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "close",
+        "the",
+        "window"
+      ]
+    ],
+    [
+      "la ville",
+      "visiter la ville",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "the",
+        "city"
+      ]
+    ],
+    [
+      "la campagne",
+      "préférer la campagne",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prefer",
+        "the",
+        "countryside"
+      ]
+    ],
+    [
+      "la montagne",
+      "aimer la montagne",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "love",
+        "the",
+        "mountain"
+      ]
+    ],
+    [
+      "la forêt",
+      "explorer la forêt",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "explore",
+        "the",
+        "forest"
+      ]
+    ],
+    [
+      "la cabine",
+      "appeler une cabine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "call",
+        "a",
+        "taxi"
+      ]
+    ]
+  ],
+  "th05_home_m": [
+    [
+      "le lit",
+      "faire le lit",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "make",
+        "the",
+        "bed"
+      ]
+    ],
+    [
+      "le canapé",
+      "acheter le canapé",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "the",
+        "sofa"
+      ]
+    ],
+    [
+      "le bureau",
+      "nettoyer le bureau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "the",
+        "desk"
+      ]
+    ],
+    [
+      "le placard",
+      "ouvrir le placard",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "the",
+        "cupboard"
+      ]
+    ],
+    [
+      "le frigo",
+      "remplir le frigo",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "fill",
+        "the",
+        "fridge"
+      ]
+    ],
+    [
+      "le four",
+      "utiliser le four",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "the",
+        "oven"
+      ]
+    ],
+    [
+      "le micro-ondes",
+      "allumer le micro-ondes",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn on",
+        "the",
+        "microwave"
+      ]
+    ],
+    [
+      "le lave-vaisselle",
+      "charger le lave-vaisselle",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "load",
+        "the",
+        "dishwasher"
+      ]
+    ],
+    [
+      "le lave-linge",
+      "réparer le lave-linge",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "repair",
+        "the",
+        "washing machine"
+      ]
+    ],
+    [
+      "le sèche-linge",
+      "éteindre le sèche-linge",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn off",
+        "the",
+        "tumble dryer"
+      ]
+    ],
+    [
+      "le balcon",
+      "regarder du balcon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look from",
+        "the",
+        "balcony"
+      ]
+    ],
+    [
+      "le salon",
+      "décorer le salon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "decorate",
+        "the",
+        "living room"
+      ]
+    ],
+    [
+      "le couloir",
+      "traverser le couloir",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "cross",
+        "the",
+        "hallway"
+      ]
+    ],
+    [
+      "le plafond",
+      "peindre le plafond",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "paint",
+        "the",
+        "ceiling"
+      ]
+    ],
+    [
+      "le sol",
+      "laver le sol",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wash",
+        "the",
+        "floor"
+      ]
+    ],
+    [
+      "le tapis",
+      "aspirer le tapis",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "vacuum",
+        "the",
+        "carpet"
+      ]
+    ],
+    [
+      "le rideau",
+      "changer le rideau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "change",
+        "the",
+        "curtain"
+      ]
+    ],
+    [
+      "le radiateur",
+      "allumer le radiateur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn on",
+        "the",
+        "radiator"
+      ]
+    ],
+    [
+      "le compteur",
+      "lire le compteur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "read",
+        "the",
+        "meter"
+      ]
+    ],
+    [
+      "le contrat",
+      "signer le contrat",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "sign",
+        "the",
+        "contract"
+      ]
+    ],
+    [
+      "le mur",
+      "peindre le mur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "paint",
+        "the",
+        "wall"
+      ]
+    ],
+    [
+      "le chauffage",
+      "allumer le chauffage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn on",
+        "the",
+        "heating"
+      ]
+    ],
+    [
+      "le jardin",
+      "arroser le jardin",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "water",
+        "the",
+        "garden"
+      ]
+    ],
+    [
+      "le garage",
+      "ranger le garage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "tidy up",
+        "the",
+        "garage"
+      ]
+    ],
+    [
+      "le loyer",
+      "payer le loyer",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "pay",
+        "the",
+        "rent"
+      ]
+    ],
+    [
+      "le fauteuil",
+      "déplacer le fauteuil",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "move",
+        "the",
+        "armchair"
+      ]
+    ],
+    [
+      "le quartier",
+      "visiter le quartier",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "the",
+        "neighborhood"
+      ]
+    ],
+    [
+      "le toit",
+      "réparer le toit",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "repair",
+        "the",
+        "roof"
+      ]
+    ]
+  ],
+  "th05_home_f": [
+    [
+      "la table",
+      "nettoyer la table",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "NaN",
+        "table"
+      ]
+    ],
+    [
+      "la chaise",
+      "réparer la chaise",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "repair",
+        "NaN",
+        "chair"
+      ]
+    ],
+    [
+      "la lampe",
+      "allumer la lampe",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn on",
+        "NaN",
+        "lamp"
+      ]
+    ],
+    [
+      "la fenêtre",
+      "ouvrir la fenêtre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "NaN",
+        "window"
+      ]
+    ],
+    [
+      "la porte",
+      "fermer la porte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "close",
+        "NaN",
+        "door"
+      ]
+    ],
+    [
+      "la cuisine",
+      "nettoyer la cuisine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "NaN",
+        "kitchen"
+      ]
+    ],
+    [
+      "la chambre",
+      "décorer la chambre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "decorate",
+        "NaN",
+        "bedroom"
+      ]
+    ],
+    [
+      "la douche",
+      "prendre la douche",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "shower"
+      ]
+    ],
+    [
+      "la baignoire",
+      "remplir la baignoire",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "fill",
+        "NaN",
+        "bathtub"
+      ]
+    ],
+    [
+      "la vaisselle",
+      "faire la vaisselle",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "do",
+        "NaN",
+        "dishes"
+      ]
+    ],
+    [
+      "la poubelle",
+      "vider la poubelle",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "empty",
+        "NaN",
+        "trash can"
+      ]
+    ],
+    [
+      "la moquette",
+      "aspirer la moquette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "vacuum",
+        "NaN",
+        "carpet"
+      ]
+    ],
+    [
+      "la poussière",
+      "enlever la poussière",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "remove",
+        "NaN",
+        "dust"
+      ]
+    ],
+    [
+      "la clé",
+      "perdre la clé",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "lose",
+        "NaN",
+        "key"
+      ]
+    ],
+    [
+      "la location",
+      "chercher la location",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look for",
+        "NaN",
+        "rental"
+      ]
+    ],
+    [
+      "la caution",
+      "payer la caution",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "pay",
+        "NaN",
+        "deposit"
+      ]
+    ],
+    [
+      "la facture",
+      "régler la facture",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "pay",
+        "NaN",
+        "bill"
+      ]
+    ],
+    [
+      "la terrasse",
+      "profiter de la terrasse",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "enjoy",
+        "NaN",
+        "NaN",
+        "terrace"
+      ]
+    ],
+    [
+      "la lumière",
+      "éteindre la lumière",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "turn off",
+        "NaN",
+        "light"
+      ]
+    ],
+    [
+      "la décoration",
+      "choisir la décoration",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "decoration"
+      ]
+    ]
+  ],
+  "th06_health_m": [
+    [
+      "le médicament",
+      "prendre le médicament",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "medicine"
+      ]
+    ],
+    [
+      "le comprimé",
+      "avaler le comprimé",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "swallow",
+        "NaN",
+        "tablet"
+      ]
+    ],
+    [
+      "le sirop",
+      "boire le sirop",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "drink",
+        "NaN",
+        "syrup"
+      ]
+    ],
+    [
+      "le thermomètre",
+      "utiliser le thermomètre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "thermometer"
+      ]
+    ],
+    [
+      "le pansement",
+      "changer le pansement",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "change",
+        "NaN",
+        "bandage"
+      ]
+    ],
+    [
+      "le médecin",
+      "voir le médecin",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "see",
+        "NaN",
+        "doctor"
+      ]
+    ],
+    [
+      "le dentiste",
+      "consulter le dentiste",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "consult",
+        "NaN",
+        "dentist"
+      ]
+    ],
+    [
+      "le rhume",
+      "avoir le rhume",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "cold"
+      ]
+    ],
+    [
+      "le rendez-vous",
+      "prendre le rendez-vous",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "make",
+        "NaN",
+        "appointment"
+      ]
+    ],
+    [
+      "le pharmacien",
+      "demander au pharmacien",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "ask",
+        "NaN",
+        "pharmacist"
+      ]
+    ],
+    [
+      "le bras",
+      "avoir mal au bras",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "arm"
+      ]
+    ],
+    [
+      "le dos",
+      "avoir mal au dos",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "back"
+      ]
+    ],
+    [
+      "le ventre",
+      "avoir mal au ventre",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "stomach"
+      ]
+    ],
+    [
+      "le genou",
+      "avoir mal au genou",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "knee"
+      ]
+    ],
+    [
+      "le pied",
+      "avoir mal au pied",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "foot"
+      ]
+    ],
+    [
+      "le cou",
+      "avoir mal au cou",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "neck"
+      ]
+    ],
+    [
+      "le nez",
+      "avoir mal au nez",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "nose"
+      ]
+    ],
+    [
+      "le doigt",
+      "avoir mal au doigt",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "finger"
+      ]
+    ],
+    [
+      "le coude",
+      "avoir mal au coude",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "elbow"
+      ]
+    ],
+    [
+      "le poignet",
+      "avoir mal au poignet",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "wrist"
+      ]
+    ],
+    [
+      "le mal de tête",
+      "avoir le mal de tête",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "NaN",
+        "headache"
+      ]
+    ],
+    [
+      "le mal de gorge",
+      "avoir le mal de gorge",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "NaN",
+        "NaN",
+        "sore throat"
+      ]
+    ],
+    [
+      "le cabinet",
+      "visiter le cabinet",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "doctor's office"
+      ]
+    ],
+    [
+      "le docteur",
+      "voir le docteur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "see",
+        "NaN",
+        "doctor"
+      ]
+    ],
+    [
+      "le traitement",
+      "suivre le traitement",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "follow",
+        "NaN",
+        "treatment"
+      ]
+    ]
+  ],
+  "th06_health_f": [
+    [
+      "la pharmacie",
+      "aller à la pharmacie",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "go",
+        "to",
+        "the",
+        "pharmacy"
+      ]
+    ],
+    [
+      "la narine",
+      "respirer par la narine",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "breathe",
+        "through",
+        "the",
+        "nostril"
+      ]
+    ],
+    [
+      "la radio",
+      "passer une radio",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "a",
+        "X-ray"
+      ]
+    ],
+    [
+      "la main",
+      "laver la main",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wash",
+        "NaN",
+        "hand"
+      ]
+    ],
+    [
+      "la jambe",
+      "casser la jambe",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "break",
+        "NaN",
+        "leg"
+      ]
+    ],
+    [
+      "la fièvre",
+      "avoir la fièvre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "fever"
+      ]
+    ],
+    [
+      "la toux",
+      "avoir la toux",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "cough"
+      ]
+    ],
+    [
+      "la peau",
+      "protéger la peau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "protect",
+        "NaN",
+        "skin"
+      ]
+    ],
+    [
+      "la bouche",
+      "ouvrir la bouche",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "NaN",
+        "mouth"
+      ]
+    ],
+    [
+      "la dent",
+      "brosser la dent",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "brush",
+        "NaN",
+        "tooth"
+      ]
+    ],
+    [
+      "la poitrine",
+      "toucher la poitrine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "touch",
+        "NaN",
+        "chest"
+      ]
+    ],
+    [
+      "la cheville",
+      "tordre la cheville",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "twist",
+        "NaN",
+        "ankle"
+      ]
+    ],
+    [
+      "la grippe",
+      "attraper la grippe",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "catch",
+        "NaN",
+        "flu"
+      ]
+    ],
+    [
+      "la maladie",
+      "soigner la maladie",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "treat",
+        "NaN",
+        "illness"
+      ]
+    ],
+    [
+      "la blessure",
+      "nettoyer la blessure",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "NaN",
+        "injury"
+      ]
+    ],
+    [
+      "la température",
+      "prendre la température",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "temperature"
+      ]
+    ],
+    [
+      "la douleur",
+      "calmer la douleur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "calm",
+        "NaN",
+        "pain"
+      ]
+    ],
+    [
+      "la gorge",
+      "examiner la gorge",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "examine",
+        "NaN",
+        "throat"
+      ]
+    ],
+    [
+      "la santé",
+      "garder la santé",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "keep",
+        "NaN",
+        "health"
+      ]
+    ],
+    [
+      "la crème",
+      "appliquer la crème",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "apply",
+        "NaN",
+        "cream"
+      ]
+    ],
+    [
+      "la consultation",
+      "prendre une consultation",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "consultation"
+      ]
+    ]
+  ],
+  "th07_work_m": [
+    [
+      "le métier",
+      "choisir le métier",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "profession"
+      ]
+    ],
+    [
+      "le travail",
+      "trouver le travail",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "find",
+        "NaN",
+        "work"
+      ]
+    ],
+    [
+      "le bureau",
+      "nettoyer le bureau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "clean",
+        "NaN",
+        "office"
+      ]
+    ],
+    [
+      "le collègue",
+      "aider le collègue",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "help",
+        "NaN",
+        "colleague"
+      ]
+    ],
+    [
+      "le patron",
+      "rencontrer le patron",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "meet",
+        "NaN",
+        "boss"
+      ]
+    ],
+    [
+      "le salaire",
+      "recevoir le salaire",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "receive",
+        "NaN",
+        "salary"
+      ]
+    ],
+    [
+      "le contrat",
+      "signer le contrat",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "sign",
+        "NaN",
+        "contract"
+      ]
+    ],
+    [
+      "le projet",
+      "finir le projet",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "finish",
+        "NaN",
+        "project"
+      ]
+    ],
+    [
+      "le rendez-vous",
+      "avoir le rendez-vous",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "have",
+        "NaN",
+        "appointment"
+      ]
+    ],
+    [
+      "le diplôme",
+      "obtenir le diplôme",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "obtain",
+        "NaN",
+        "diploma"
+      ]
+    ],
+    [
+      "le professeur",
+      "écouter le professeur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "listen to",
+        "NaN",
+        "teacher"
+      ]
+    ],
+    [
+      "le cahier",
+      "ouvrir le cahier",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "NaN",
+        "notebook"
+      ]
+    ],
+    [
+      "le stylo",
+      "utiliser le stylo",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "pen"
+      ]
+    ],
+    [
+      "le livre",
+      "lire le livre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "read",
+        "NaN",
+        "book"
+      ]
+    ],
+    [
+      "le tableau",
+      "regarder le tableau",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "look at",
+        "NaN",
+        "blackboard"
+      ]
+    ],
+    [
+      "le cours",
+      "suivre le cours",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "follow",
+        "NaN",
+        "class"
+      ]
+    ],
+    [
+      "le devoir",
+      "faire le devoir",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "do",
+        "NaN",
+        "homework"
+      ]
+    ],
+    [
+      "le examen",
+      "réussir le examen",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "pass",
+        "NaN",
+        "exam"
+      ]
+    ],
+    [
+      "le stage",
+      "commencer le stage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "start",
+        "NaN",
+        "internship"
+      ]
+    ],
+    [
+      "le entretien",
+      "préparer le entretien",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prepare",
+        "NaN",
+        "interview"
+      ]
+    ],
+    [
+      "le directeur",
+      "rencontrer le directeur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "meet",
+        "NaN",
+        "director"
+      ]
+    ],
+    [
+      "le problème",
+      "résoudre le problème",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "solve",
+        "NaN",
+        "problem"
+      ]
+    ],
+    [
+      "le résultat",
+      "attendre le résultat",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "result"
+      ]
+    ],
+    [
+      "le succès",
+      "célébrer le succès",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "to celebrate",
+        "the",
+        "success"
+      ]
+    ]
+  ],
+  "th07_work_f": [
+    [
+      "la secrétaire",
+      "embaucher la secrétaire",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "hire",
+        "NaN",
+        "secretary"
+      ]
+    ],
+    [
+      "la bibliothèque",
+      "visiter la bibliothèque",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "library"
+      ]
+    ],
+    [
+      "la cantine",
+      "aimer la cantine",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "like",
+        "NaN",
+        "cafeteria"
+      ]
+    ],
+    [
+      "la réunion",
+      "organiser la réunion",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "organize",
+        "NaN",
+        "meeting"
+      ]
+    ],
+    [
+      "la pause",
+      "prendre la pause",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "NaN",
+        "break"
+      ]
+    ],
+    [
+      "la formation",
+      "suivre la formation",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "follow",
+        "NaN",
+        "training"
+      ]
+    ],
+    [
+      "la candidature",
+      "envoyer la candidature",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "send",
+        "NaN",
+        "application"
+      ]
+    ],
+    [
+      "la réponse",
+      "attendre la réponse",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "response"
+      ]
+    ],
+    [
+      "la question",
+      "poser la question",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "ask",
+        "NaN",
+        "question"
+      ]
+    ],
+    [
+      "la note",
+      "recevoir la note",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "receive",
+        "NaN",
+        "grade"
+      ]
+    ],
+    [
+      "la leçon",
+      "comprendre la leçon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "understand",
+        "NaN",
+        "lesson"
+      ]
+    ],
+    [
+      "la table",
+      "déplacer la table",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "move",
+        "NaN",
+        "table"
+      ]
+    ],
+    [
+      "la chaise",
+      "réparer la chaise",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "repair",
+        "NaN",
+        "chair"
+      ]
+    ],
+    [
+      "la porte",
+      "fermer la porte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "close",
+        "NaN",
+        "door"
+      ]
+    ],
+    [
+      "la fenêtre",
+      "ouvrir la fenêtre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "open",
+        "NaN",
+        "window"
+      ]
+    ],
+    [
+      "la clé",
+      "perdre la clé",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "lose",
+        "NaN",
+        "key"
+      ]
+    ],
+    [
+      "la photocopie",
+      "faire la photocopie",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "make",
+        "NaN",
+        "photocopy"
+      ]
+    ],
+    [
+      "la liste",
+      "vérifier la liste",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "check",
+        "NaN",
+        "list"
+      ]
+    ],
+    [
+      "la lettre",
+      "écrire la lettre",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "write",
+        "NaN",
+        "letter"
+      ]
+    ],
+    [
+      "la présentation",
+      "faire la présentation",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "do",
+        "NaN",
+        "presentation"
+      ]
+    ],
+    [
+      "la tâche",
+      "finir la tâche",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "finish",
+        "NaN",
+        "task"
+      ]
+    ],
+    [
+      "la directrice",
+      "rencontrer la directrice",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "meet",
+        "NaN",
+        "director (female)"
+      ]
+    ],
+    [
+      "la candidate",
+      "interviewer la candidate",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "interview",
+        "NaN",
+        "candidate (female)"
+      ]
+    ],
+    [
+      "la collègue",
+      "aider la collègue",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "help",
+        "NaN",
+        "colleague (female)"
+      ]
+    ],
+    [
+      "la profession",
+      "choisir la profession",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "profession"
+      ]
+    ]
+  ],
+  "th08_leisure_m": [
+    [
+      "le soleil",
+      "regarder le soleil",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "watch",
+        "NaN",
+        "sun"
+      ]
+    ],
+    [
+      "le vent",
+      "sentir le vent",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "feel",
+        "NaN",
+        "wind"
+      ]
+    ],
+    [
+      "le nuage",
+      "observer le nuage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "observe",
+        "NaN",
+        "cloud"
+      ]
+    ],
+    [
+      "le voyage",
+      "planifier le voyage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "plan",
+        "NaN",
+        "trip"
+      ]
+    ],
+    [
+      "le billet",
+      "acheter le billet",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "NaN",
+        "ticket"
+      ]
+    ],
+    [
+      "le passeport",
+      "vérifier le passeport",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "check",
+        "NaN",
+        "passport"
+      ]
+    ],
+    [
+      "le guide",
+      "consulter le guide",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "consult",
+        "NaN",
+        "guidebook"
+      ]
+    ],
+    [
+      "le parc",
+      "visiter le parc",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "park"
+      ]
+    ],
+    [
+      "le lac",
+      "admirer le lac",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "admire",
+        "NaN",
+        "lake"
+      ]
+    ],
+    [
+      "le sentier",
+      "suivre le sentier",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "follow",
+        "NaN",
+        "trail"
+      ]
+    ],
+    [
+      "le vélo",
+      "utiliser le vélo",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "bicycle"
+      ]
+    ],
+    [
+      "le ballon",
+      "lancer le ballon",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "throw",
+        "NaN",
+        "ball"
+      ]
+    ],
+    [
+      "le match",
+      "regarder le match",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "watch",
+        "NaN",
+        "game"
+      ]
+    ],
+    [
+      "le ciel",
+      "contempler le ciel",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "contemplate",
+        "NaN",
+        "sky"
+      ]
+    ],
+    [
+      "le temps",
+      "prévoir le temps",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "forecast",
+        "NaN",
+        "weather"
+      ]
+    ],
+    [
+      "le paysage",
+      "photographier le paysage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "photograph",
+        "NaN",
+        "landscape"
+      ]
+    ],
+    [
+      "le camping",
+      "organiser le camping",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "organize",
+        "NaN",
+        "camping"
+      ]
+    ],
+    [
+      "le pique-nique",
+      "préparer le pique-nique",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prepare",
+        "NaN",
+        "picnic"
+      ]
+    ],
+    [
+      "le sport",
+      "pratiquer le sport",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "practice",
+        "NaN",
+        "sport"
+      ]
+    ],
+    [
+      "le sac",
+      "préparer le sac",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prepare",
+        "NaN",
+        "bag"
+      ]
+    ],
+    [
+      "le musée",
+      "choisir le musée",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "museum"
+      ]
+    ],
+    [
+      "le monument",
+      "photographier le monument",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "photograph",
+        "NaN",
+        "monument"
+      ]
+    ],
+    [
+      "le jardin",
+      "arroser le jardin",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "water",
+        "NaN",
+        "garden"
+      ]
+    ],
+    [
+      "le concert",
+      "attendre le concert",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "concert"
+      ]
+    ],
+    [
+      "le beau temps",
+      "aimer le beau temps",
+      [
+        "v",
+        "NaN",
+        "adj",
+        "n"
+      ],
+      [
+        "love",
+        "NaN",
+        "beautiful",
+        "weather"
+      ]
+    ],
+    [
+      "le mauvais temps",
+      "détester le mauvais temps",
+      [
+        "v",
+        "NaN",
+        "adj",
+        "n"
+      ],
+      [
+        "hate",
+        "NaN",
+        "bad",
+        "weather"
+      ]
+    ],
+    [
+      "le départ",
+      "préparer le départ",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "prepare",
+        "NaN",
+        "departure"
+      ]
+    ],
+    [
+      "le retour",
+      "organiser le retour",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "organize",
+        "NaN",
+        "return"
+      ]
+    ],
+    [
+      "le sac à dos",
+      "porter le sac à dos",
+      [
+        "v",
+        "NaN",
+        "n",
+        "NaN",
+        "n"
+      ],
+      [
+        "carry",
+        "NaN",
+        "backpack",
+        "NaN",
+        "back"
+      ]
+    ],
+    [
+      "le but",
+      "marquer le but",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "score",
+        "NaN",
+        "goal"
+      ]
+    ],
+    [
+      "le ciel bleu",
+      "observer le ciel bleu",
+      [
+        "v",
+        "NaN",
+        "n",
+        "adj"
+      ],
+      [
+        "observe",
+        "NaN",
+        "sky",
+        "blue"
+      ]
+    ],
+    [
+      "le temps chaud",
+      "préférer le temps chaud",
+      [
+        "v",
+        "NaN",
+        "n",
+        "adj"
+      ],
+      [
+        "prefer",
+        "NaN",
+        "weather",
+        "hot"
+      ]
+    ],
+    [
+      "le voyage long",
+      "éviter le voyage long",
+      [
+        "v",
+        "NaN",
+        "n",
+        "adj"
+      ],
+      [
+        "avoid",
+        "NaN",
+        "trip",
+        "long"
+      ]
+    ],
+    [
+      "le sport intense",
+      "choisir le sport intense",
+      [
+        "v",
+        "NaN",
+        "n",
+        "adj"
+      ],
+      [
+        "choose",
+        "NaN",
+        "sport",
+        "intense"
+      ]
+    ]
+  ],
+  "th08_leisure_f": [
+    [
+      "la plage",
+      "visiter la plage",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "visit",
+        "NaN",
+        "beach"
+      ]
+    ],
+    [
+      "la montagne",
+      "escalader la montagne",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "climb",
+        "NaN",
+        "mountain"
+      ]
+    ],
+    [
+      "la forêt",
+      "explorer la forêt",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "explore",
+        "NaN",
+        "forest"
+      ]
+    ],
+    [
+      "la rivière",
+      "nager dans la rivière",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "swim",
+        "in",
+        "the",
+        "river"
+      ]
+    ],
+    [
+      "la mer",
+      "regarder la mer",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "watch",
+        "NaN",
+        "sea"
+      ]
+    ],
+    [
+      "la tempête",
+      "craindre la tempête",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "fear",
+        "NaN",
+        "storm"
+      ]
+    ],
+    [
+      "la pluie",
+      "attendre la pluie",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wait for",
+        "NaN",
+        "rain"
+      ]
+    ],
+    [
+      "la neige",
+      "aimer la neige",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "love",
+        "NaN",
+        "snow"
+      ]
+    ],
+    [
+      "la valise",
+      "préparer la valise",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "pack",
+        "NaN",
+        "suitcase"
+      ]
+    ],
+    [
+      "la carte",
+      "consulter la carte",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "consult",
+        "NaN",
+        "map"
+      ]
+    ],
+    [
+      "la tente",
+      "monter la tente",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "set up",
+        "NaN",
+        "tent"
+      ]
+    ],
+    [
+      "la randonnée",
+      "organiser une randonnée",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "organize",
+        "a",
+        "hike"
+      ]
+    ],
+    [
+      "la balade",
+      "faire une balade",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "a",
+        "walk"
+      ]
+    ],
+    [
+      "la piscine",
+      "nager à la piscine",
+      [
+        "v",
+        "NaN",
+        "NaN",
+        "n"
+      ],
+      [
+        "swim",
+        "at",
+        "the",
+        "pool"
+      ]
+    ],
+    [
+      "la bicyclette",
+      "utiliser la bicyclette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "use",
+        "NaN",
+        "bicycle"
+      ]
+    ],
+    [
+      "la raquette",
+      "acheter une raquette",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "buy",
+        "a",
+        "racket"
+      ]
+    ],
+    [
+      "la balle",
+      "lancer la balle",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "throw",
+        "NaN",
+        "ball"
+      ]
+    ],
+    [
+      "la chaussure",
+      "porter la chaussure",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "wear",
+        "NaN",
+        "shoe"
+      ]
+    ],
+    [
+      "la glace",
+      "manger une glace",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "eat",
+        "an",
+        "ice cream"
+      ]
+    ],
+    [
+      "la cascade",
+      "photographier la cascade",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "photograph",
+        "NaN",
+        "waterfall"
+      ]
+    ],
+    [
+      "la campagne",
+      "découvrir la campagne",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "discover",
+        "NaN",
+        "countryside"
+      ]
+    ],
+    [
+      "la chaleur",
+      "supporter la chaleur",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "bear",
+        "NaN",
+        "heat"
+      ]
+    ],
+    [
+      "la promenade",
+      "faire une promenade",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "take",
+        "a",
+        "walk"
+      ]
+    ],
+    [
+      "la natation",
+      "pratiquer la natation",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "practice",
+        "NaN",
+        "swimming"
+      ]
+    ],
+    [
+      "la course",
+      "commencer la course",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "start",
+        "NaN",
+        "race"
+      ]
+    ],
+    [
+      "la visite",
+      "planifier la visite",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "plan",
+        "NaN",
+        "visit"
+      ]
+    ],
+    [
+      "la météo",
+      "consulter la météo",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "check",
+        "NaN",
+        "weather"
+      ]
+    ],
+    [
+      "la destination",
+      "choisir la destination",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "choose",
+        "NaN",
+        "destination"
+      ]
+    ],
+    [
+      "la brume",
+      "voir la brume",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "see",
+        "NaN",
+        "mist"
+      ]
+    ],
+    [
+      "la vallée",
+      "découvrir la vallée",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "discover",
+        "NaN",
+        "valley"
+      ]
+    ],
+    [
+      "la lune",
+      "observer la lune",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "observe",
+        "NaN",
+        "moon"
+      ]
+    ],
+    [
+      "la route",
+      "suivre la route",
+      [
+        "v",
+        "NaN",
+        "n"
+      ],
+      [
+        "follow",
+        "NaN",
+        "road"
+      ]
+    ]
+  ]
+}

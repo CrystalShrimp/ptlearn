@@ -1,0 +1,63 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+.DS_Store
+.vscode/
+*.local
+*.tsbuildinfo
+coverage/
+.eslintcache
+
+# Env / Secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+build/
+
+# Capacitor / Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/build/
+android/app/src/main/assets/public/
+android/build/
+android/capacitor-cordova-android-plugins/build/
+android/app/intermediates/
+android/app/generated/
+*.iml
+*.jks
+*.keystore
+
+# Python / Environment
+__pycache__/
+tools/**/__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+ENV/
+
+# Project Specific (Generated Data)
+assets/audio/generated/
+assets/audio/tmp/
+public/assets/audio/generated/
+public/assets/audio/tmp/
+tools/vocab_output.json
+tools/meme/meme_output.json
+tools/chat/chat_output.json
+
+# Local Configuration (Ignored due to absolute paths)
+config.py
+
+# Temp / Misc
+icon_files/
+tmp_context.txt
+Thumbs.db
+.directory

@@ -1,0 +1,2494 @@
+[
+  {
+    "id": "s1",
+    "title": "Simplified Social & People 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Comment tu t'appelles ?",
+        "gap_text": "Comment tu ___ ?",
+        "correct_verb": "t'appelles",
+        "scramble": [
+          "Comment",
+          "tu",
+          "t'appelles",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_1_1.mp3",
+        "en": "What is your name?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Je m'appelle Pierre.",
+        "gap_text": "Je ___ Pierre.",
+        "correct_verb": "m'appelle",
+        "scramble": [
+          "Je",
+          "m'appelle",
+          "Pierre",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_1_2.mp3",
+        "en": "My name is Pierre.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th01_social"
+  },
+  {
+    "id": "s2",
+    "title": "Simplified Social & People 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu as quel âge ?",
+        "gap_text": "Tu ___ quel âge ?",
+        "correct_verb": "as",
+        "scramble": [
+          "Tu",
+          "as",
+          "quel",
+          "âge",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_2_1.mp3",
+        "en": "How old are you?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "J'ai vingt ans.",
+        "gap_text": "J'___ vingt ans.",
+        "correct_verb": "ai",
+        "scramble": [
+          "J'ai",
+          "vingt",
+          "ans",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_2_2.mp3",
+        "en": "I am twenty years old.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th01_social"
+  },
+  {
+    "id": "s3",
+    "title": "Simplified Social & People 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où habites-tu ?",
+        "gap_text": "Où ___-tu ?",
+        "correct_verb": "habites",
+        "scramble": [
+          "Où",
+          "habites-tu",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_3_1.mp3",
+        "en": "Where do you live?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "J'habite à Lyon.",
+        "gap_text": "J'___ à Lyon.",
+        "correct_verb": "habite",
+        "scramble": [
+          "J'habite",
+          "à",
+          "Lyon",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_3_2.mp3",
+        "en": "I live in Lyon.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th01_social"
+  },
+  {
+    "id": "s4",
+    "title": "Simplified Social & People 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu es français ?",
+        "gap_text": "Tu ___ français ?",
+        "correct_verb": "es",
+        "scramble": [
+          "Tu",
+          "es",
+          "français",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_4_1.mp3",
+        "en": "Are you French?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Non, je suis italien.",
+        "gap_text": "Non, je ___ italien.",
+        "correct_verb": "suis",
+        "scramble": [
+          "Non",
+          ",",
+          "je",
+          "suis",
+          "italien",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_4_2.mp3",
+        "en": "No, I am Italian.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th01_social"
+  },
+  {
+    "id": "s5",
+    "title": "Simplified Social & People 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Comment ça va ?",
+        "gap_text": "Comment ça ___ ?",
+        "correct_verb": "va",
+        "scramble": [
+          "Comment",
+          "ça",
+          "va",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_5_1.mp3",
+        "en": "How is it going?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Je vais très bien.",
+        "gap_text": "Je ___ très bien.",
+        "correct_verb": "vais",
+        "scramble": [
+          "Je",
+          "vais",
+          "très",
+          "bien",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_5_2.mp3",
+        "en": "I am doing very well.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th01_social"
+  },
+  {
+    "id": "s6",
+    "title": "Simplified Social & People 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Qui est-ce ?",
+        "gap_text": "Qui ___-ce ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Qui",
+          "est-ce",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_6_1.mp3",
+        "en": "Who is this?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "C'est mon ami Marc.",
+        "gap_text": "___ mon ami Marc.",
+        "correct_verb": "C'est",
+        "scramble": [
+          "C'est",
+          "mon",
+          "ami",
+          "Marc",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_6_2.mp3",
+        "en": "This is my friend Marc.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th01_social"
+  },
+  {
+    "id": "s7",
+    "title": "Simplified Food & Drinks 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu veux du café ?",
+        "gap_text": "Tu ___ du café ?",
+        "correct_verb": "veux",
+        "scramble": [
+          "Tu",
+          "veux",
+          "du",
+          "café",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_7_1.mp3",
+        "en": "Do you want coffee?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, j'aime le café.",
+        "gap_text": "Oui, j'___ le café.",
+        "correct_verb": "aime",
+        "scramble": [
+          "Oui",
+          ",",
+          "j'aime",
+          "le",
+          "café",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_7_2.mp3",
+        "en": "Yes, I like coffee.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th02_food"
+  },
+  {
+    "id": "s8",
+    "title": "Simplified Food & Drinks 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est le pain ?",
+        "gap_text": "Où ___ le pain ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "le",
+          "pain",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_8_1.mp3",
+        "en": "Where is the bread?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Il est sur la table.",
+        "gap_text": "Il ___ sur la table.",
+        "correct_verb": "est",
+        "scramble": [
+          "Il",
+          "est",
+          "sur",
+          "la",
+          "table",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_8_2.mp3",
+        "en": "It is on the table.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th02_food"
+  },
+  {
+    "id": "s9",
+    "title": "Simplified Food & Drinks 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu manges de la viande ?",
+        "gap_text": "Tu ___ de la viande ?",
+        "correct_verb": "manges",
+        "scramble": [
+          "Tu",
+          "manges",
+          "de",
+          "la",
+          "viande",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_9_1.mp3",
+        "en": "Do you eat meat?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Non, je suis végétarien.",
+        "gap_text": "Non, je ___ végétarien.",
+        "correct_verb": "suis",
+        "scramble": [
+          "Non",
+          ",",
+          "je",
+          "suis",
+          "végétarien",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_9_2.mp3",
+        "en": "No, I am vegetarian.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th02_food"
+  },
+  {
+    "id": "s10",
+    "title": "Simplified Food & Drinks 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Le gâteau est bon ?",
+        "gap_text": "Le gâteau ___ bon ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Le",
+          "gâteau",
+          "est",
+          "bon",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_10_1.mp3",
+        "en": "Is the cake good?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, il est délicieux.",
+        "gap_text": "Oui, il ___ délicieux.",
+        "correct_verb": "est",
+        "scramble": [
+          "Oui",
+          ",",
+          "il",
+          "est",
+          "délicieux",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_10_2.mp3",
+        "en": "Yes, it is delicious.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th02_food"
+  },
+  {
+    "id": "s11",
+    "title": "Simplified Food & Drinks 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu bois du thé ?",
+        "gap_text": "Tu ___ du thé ?",
+        "correct_verb": "bois",
+        "scramble": [
+          "Tu",
+          "bois",
+          "du",
+          "thé",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_11_1.mp3",
+        "en": "Do you drink tea?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je bois du thé noir.",
+        "gap_text": "Oui, je ___ du thé noir.",
+        "correct_verb": "bois",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "bois",
+          "du",
+          "thé",
+          "noir",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_11_2.mp3",
+        "en": "Yes, I drink black tea.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th02_food"
+  },
+  {
+    "id": "s12",
+    "title": "Simplified Food & Drinks 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est le restaurant ?",
+        "gap_text": "Où ___ le r___aurant ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "le",
+          "restaurant",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_12_1.mp3",
+        "en": "Where is the restaurant?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Il est près d'ici.",
+        "gap_text": "Il ___ près d'ici.",
+        "correct_verb": "est",
+        "scramble": [
+          "Il",
+          "est",
+          "près",
+          "d'ici",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_12_2.mp3",
+        "en": "It is near here.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th02_food"
+  },
+  {
+    "id": "s13",
+    "title": "Simplified Daily Routine 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "À quelle heure tu te lèves ?",
+        "gap_text": "À quelle heure tu te ___ ?",
+        "correct_verb": "lèves",
+        "scramble": [
+          "À",
+          "quelle",
+          "heure",
+          "tu",
+          "te",
+          "lèves",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_13_1.mp3",
+        "en": "What time do you get up?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Je me lève à sept heures.",
+        "gap_text": "Je me ___ à sept heures.",
+        "correct_verb": "lève",
+        "scramble": [
+          "Je",
+          "me",
+          "lève",
+          "à",
+          "sept",
+          "heures",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_13_2.mp3",
+        "en": "I get up at seven o'clock.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th03_daily"
+  },
+  {
+    "id": "s14",
+    "title": "Simplified Daily Routine 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu prends une douche ?",
+        "gap_text": "Tu ___ une douche ?",
+        "correct_verb": "prends",
+        "scramble": [
+          "Tu",
+          "prends",
+          "une",
+          "douche",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_14_1.mp3",
+        "en": "Are you taking a shower?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je prends une douche froide.",
+        "gap_text": "Oui, je ___ une douche froide.",
+        "correct_verb": "prends",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "prends",
+          "une",
+          "douche",
+          "froide",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_14_2.mp3",
+        "en": "Yes, I am taking a cold shower.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th03_daily"
+  },
+  {
+    "id": "s15",
+    "title": "Simplified Daily Routine 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu travailles aujourd'hui ?",
+        "gap_text": "Tu ___ aujourd'hui ?",
+        "correct_verb": "travailles",
+        "scramble": [
+          "Tu",
+          "travailles",
+          "aujourd'hui",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_15_1.mp3",
+        "en": "Are you working today?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Non, je me repose.",
+        "gap_text": "Non, je me ___.",
+        "correct_verb": "repose",
+        "scramble": [
+          "Non",
+          ",",
+          "je",
+          "me",
+          "repose",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_15_2.mp3",
+        "en": "No, I am resting.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th03_daily"
+  },
+  {
+    "id": "s16",
+    "title": "Simplified Daily Routine 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où sont tes clés ?",
+        "gap_text": "Où ___ tes clés ?",
+        "correct_verb": "sont",
+        "scramble": [
+          "Où",
+          "sont",
+          "tes",
+          "clés",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_16_1.mp3",
+        "en": "Where are your keys?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Je cherche mes clés.",
+        "gap_text": "Je ___ mes clés.",
+        "correct_verb": "cherche",
+        "scramble": [
+          "Je",
+          "cherche",
+          "mes",
+          "clés",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_16_2.mp3",
+        "en": "I am looking for my keys.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th03_daily"
+  },
+  {
+    "id": "s17",
+    "title": "Simplified Daily Routine 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu écoutes la radio ?",
+        "gap_text": "Tu ___ la radio ?",
+        "correct_verb": "écoutes",
+        "scramble": [
+          "Tu",
+          "écoutes",
+          "la",
+          "radio",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_17_1.mp3",
+        "en": "Are you listening to the radio?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, j'écoute les infos.",
+        "gap_text": "Oui, j'___ les infos.",
+        "correct_verb": "écoute",
+        "scramble": [
+          "Oui",
+          ",",
+          "j'écoute",
+          "les",
+          "infos",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_17_2.mp3",
+        "en": "Yes, I am listening to the news.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th03_daily"
+  },
+  {
+    "id": "s18",
+    "title": "Simplified Daily Routine 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu dors bien ?",
+        "gap_text": "Tu ___ bien ?",
+        "correct_verb": "dors",
+        "scramble": [
+          "Tu",
+          "dors",
+          "bien",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_18_1.mp3",
+        "en": "Do you sleep well?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je dors beaucoup.",
+        "gap_text": "Oui, je ___ beaucoup.",
+        "correct_verb": "dors",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "dors",
+          "beaucoup",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_18_2.mp3",
+        "en": "Yes, I sleep a lot.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th03_daily"
+  },
+  {
+    "id": "s19",
+    "title": "Simplified Transportation 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est la gare ?",
+        "gap_text": "Où ___ la gare ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "la",
+          "gare",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_19_1.mp3",
+        "en": "Where is the station?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "C'est en face de la banque.",
+        "gap_text": "___ en face de la banque.",
+        "correct_verb": "C'est",
+        "scramble": [
+          "C'est",
+          "en",
+          "face",
+          "de",
+          "la",
+          "banque",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_19_2.mp3",
+        "en": "It is opposite the bank.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th04_transport"
+  },
+  {
+    "id": "s20",
+    "title": "Simplified Transportation 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu prends le bus ?",
+        "gap_text": "Tu ___ le bus ?",
+        "correct_verb": "prends",
+        "scramble": [
+          "Tu",
+          "prends",
+          "le",
+          "bus",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_20_1.mp3",
+        "en": "Are you taking the bus?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je prends le numéro dix.",
+        "gap_text": "Oui, je ___ le numéro dix.",
+        "correct_verb": "prends",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "prends",
+          "le",
+          "numéro",
+          "dix",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_20_2.mp3",
+        "en": "Yes, I am taking number ten.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th04_transport"
+  },
+  {
+    "id": "s21",
+    "title": "Simplified Transportation 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est ton vélo ?",
+        "gap_text": "Où ___ ton vélo ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "ton",
+          "vélo",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_21_1.mp3",
+        "en": "Where is your bike?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Il est dans le garage.",
+        "gap_text": "Il ___ dans le garage.",
+        "correct_verb": "est",
+        "scramble": [
+          "Il",
+          "est",
+          "dans",
+          "le",
+          "garage",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_21_2.mp3",
+        "en": "It is in the garage.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th04_transport"
+  },
+  {
+    "id": "s22",
+    "title": "Simplified Transportation 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Le train arrive quand ?",
+        "gap_text": "Le train ___ quand ?",
+        "correct_verb": "arrive",
+        "scramble": [
+          "Le",
+          "train",
+          "arrive",
+          "quand",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_22_1.mp3",
+        "en": "When does the train arrive?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Il arrive à midi.",
+        "gap_text": "Il ___ à midi.",
+        "correct_verb": "arrive",
+        "scramble": [
+          "Il",
+          "arrive",
+          "à",
+          "midi",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_22_2.mp3",
+        "en": "It arrives at noon.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th04_transport"
+  },
+  {
+    "id": "s23",
+    "title": "Simplified Transportation 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu as ton billet ?",
+        "gap_text": "Tu ___ ton billet ?",
+        "correct_verb": "as",
+        "scramble": [
+          "Tu",
+          "as",
+          "ton",
+          "billet",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_23_1.mp3",
+        "en": "Do you have your ticket?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, j'ai mon billet.",
+        "gap_text": "Oui, j'___ mon billet.",
+        "correct_verb": "ai",
+        "scramble": [
+          "Oui",
+          ",",
+          "j'ai",
+          "mon",
+          "billet",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_23_2.mp3",
+        "en": "Yes, I have my ticket.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th04_transport"
+  },
+  {
+    "id": "s24",
+    "title": "Simplified Transportation 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est l'aéroport ?",
+        "gap_text": "Où ___ l'aéroport ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "l'aéroport",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_24_1.mp3",
+        "en": "Where is the airport?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Il est loin d'ici.",
+        "gap_text": "Il ___ loin d'ici.",
+        "correct_verb": "est",
+        "scramble": [
+          "Il",
+          "est",
+          "loin",
+          "d'ici",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_24_2.mp3",
+        "en": "It is far from here.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th04_transport"
+  },
+  {
+    "id": "s25",
+    "title": "Simplified Housing 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est ta chambre ?",
+        "gap_text": "Où ___ ta chambre ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "ta",
+          "chambre",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_25_1.mp3",
+        "en": "Where is your room?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Elle est au premier étage.",
+        "gap_text": "Elle ___ au premier étage.",
+        "correct_verb": "est",
+        "scramble": [
+          "Elle",
+          "est",
+          "au",
+          "premier",
+          "étage",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_25_2.mp3",
+        "en": "It is on the first floor.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th05_home"
+  },
+  {
+    "id": "s26",
+    "title": "Simplified Housing 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "La cuisine est grande ?",
+        "gap_text": "La cuisine ___ grande ?",
+        "correct_verb": "est",
+        "scramble": [
+          "La",
+          "cuisine",
+          "est",
+          "grande",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_26_1.mp3",
+        "en": "Is the kitchen big?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, elle est très claire.",
+        "gap_text": "Oui, elle ___ très claire.",
+        "correct_verb": "est",
+        "scramble": [
+          "Oui",
+          ",",
+          "elle",
+          "est",
+          "très",
+          "claire",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_26_2.mp3",
+        "en": "Yes, it is very bright.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th05_home"
+  },
+  {
+    "id": "s27",
+    "title": "Simplified Housing 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu ouvres la fenêtre ?",
+        "gap_text": "Tu ___ la fenêtre ?",
+        "correct_verb": "ouvres",
+        "scramble": [
+          "Tu",
+          "ouvres",
+          "la",
+          "fenêtre",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_27_1.mp3",
+        "en": "Are you opening the window?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, il fait chaud.",
+        "gap_text": "Oui, il ___ chaud.",
+        "correct_verb": "fait",
+        "scramble": [
+          "Oui",
+          ",",
+          "il",
+          "fait",
+          "chaud",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_27_2.mp3",
+        "en": "Yes, it's hot.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th05_home"
+  },
+  {
+    "id": "s28",
+    "title": "Simplified Housing 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est la télé ?",
+        "gap_text": "Où ___ la télé ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "la",
+          "télé",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_28_1.mp3",
+        "en": "Where is the TV?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Elle est dans le salon.",
+        "gap_text": "Elle ___ dans le salon.",
+        "correct_verb": "est",
+        "scramble": [
+          "Elle",
+          "est",
+          "dans",
+          "le",
+          "salon",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_28_2.mp3",
+        "en": "It is in the living room.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th05_home"
+  },
+  {
+    "id": "s29",
+    "title": "Simplified Housing 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu ranges ta chambre ?",
+        "gap_text": "Tu ___ ta chambre ?",
+        "correct_verb": "ranges",
+        "scramble": [
+          "Tu",
+          "ranges",
+          "ta",
+          "chambre",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_29_1.mp3",
+        "en": "Are you tidying your room?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je range tout.",
+        "gap_text": "Oui, je ___ tout.",
+        "correct_verb": "range",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "range",
+          "tout",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_29_2.mp3",
+        "en": "Yes, I am tidying everything.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th05_home"
+  },
+  {
+    "id": "s30",
+    "title": "Simplified Housing 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Le jardin est beau ?",
+        "gap_text": "Le jardin ___ beau ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Le",
+          "jardin",
+          "est",
+          "beau",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_30_1.mp3",
+        "en": "Is the garden beautiful?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, j'aime les fleurs.",
+        "gap_text": "Oui, j'___ les fleurs.",
+        "correct_verb": "aime",
+        "scramble": [
+          "Oui",
+          ",",
+          "j'aime",
+          "les",
+          "fleurs",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_30_2.mp3",
+        "en": "Yes, I like the flowers.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th05_home"
+  },
+  {
+    "id": "s31",
+    "title": "Simplified Health 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu as mal où ?",
+        "gap_text": "Tu ___ mal où ?",
+        "correct_verb": "as",
+        "scramble": [
+          "Tu",
+          "as",
+          "mal",
+          "où",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_31_1.mp3",
+        "en": "Where does it hurt?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "J'ai mal au dos.",
+        "gap_text": "J'___ mal au dos.",
+        "correct_verb": "ai",
+        "scramble": [
+          "J'ai",
+          "mal",
+          "au",
+          "dos",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_31_2.mp3",
+        "en": "My back hurts.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th06_health"
+  },
+  {
+    "id": "s32",
+    "title": "Simplified Health 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu es malade ?",
+        "gap_text": "Tu ___ malade ?",
+        "correct_verb": "es",
+        "scramble": [
+          "Tu",
+          "es",
+          "malade",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_32_1.mp3",
+        "en": "Are you sick?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, j'ai la grippe.",
+        "gap_text": "Oui, j'___ la grippe.",
+        "correct_verb": "ai",
+        "scramble": [
+          "Oui",
+          ",",
+          "j'ai",
+          "la",
+          "grippe",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_32_2.mp3",
+        "en": "Yes, I have the flu.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th06_health"
+  },
+  {
+    "id": "s33",
+    "title": "Simplified Health 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où est le médecin ?",
+        "gap_text": "Où ___ le médecin ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Où",
+          "est",
+          "le",
+          "médecin",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_33_1.mp3",
+        "en": "Where is the doctor?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Il arrive bientôt.",
+        "gap_text": "Il ___ bientôt.",
+        "correct_verb": "arrive",
+        "scramble": [
+          "Il",
+          "arrive",
+          "bientôt",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_33_2.mp3",
+        "en": "He is coming soon.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th06_health"
+  },
+  {
+    "id": "s34",
+    "title": "Simplified Health 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu prends un médicament ?",
+        "gap_text": "Tu ___ un médicament ?",
+        "correct_verb": "prends",
+        "scramble": [
+          "Tu",
+          "prends",
+          "un",
+          "médicament",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_34_1.mp3",
+        "en": "Are you taking medicine?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je prends du sirop.",
+        "gap_text": "Oui, je ___ du sirop.",
+        "correct_verb": "prends",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "prends",
+          "du",
+          "sirop",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_34_2.mp3",
+        "en": "Yes, I am taking syrup.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th06_health"
+  },
+  {
+    "id": "s35",
+    "title": "Simplified Health 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu vas mieux ?",
+        "gap_text": "Tu ___ mieux ?",
+        "correct_verb": "vas",
+        "scramble": [
+          "Tu",
+          "vas",
+          "mieux",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_35_1.mp3",
+        "en": "Are you feeling better?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je me sens bien.",
+        "gap_text": "Oui, je me ___ bien.",
+        "correct_verb": "sens",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "me",
+          "sens",
+          "bien",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_35_2.mp3",
+        "en": "Yes, I feel good.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th06_health"
+  },
+  {
+    "id": "s36",
+    "title": "Simplified Health 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu as de la fièvre ?",
+        "gap_text": "Tu ___ de la fièvre ?",
+        "correct_verb": "as",
+        "scramble": [
+          "Tu",
+          "as",
+          "de",
+          "la",
+          "fièvre",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_36_1.mp3",
+        "en": "Do you have a fever?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Non, je n'ai pas de fièvre.",
+        "gap_text": "Non, je n'___ pas de fièvre.",
+        "correct_verb": "ai",
+        "scramble": [
+          "Non",
+          ",",
+          "je",
+          "n'ai",
+          "pas",
+          "de",
+          "fièvre",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_36_2.mp3",
+        "en": "No, I don't have a fever.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th06_health"
+  },
+  {
+    "id": "s37",
+    "title": "Simplified Work & Study 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où travailles-tu ?",
+        "gap_text": "Où ___-tu ?",
+        "correct_verb": "travailles",
+        "scramble": [
+          "Où",
+          "travailles-tu",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_37_1.mp3",
+        "en": "Where do you work?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Je travaille dans un bureau.",
+        "gap_text": "Je ___ dans un bureau.",
+        "correct_verb": "travaille",
+        "scramble": [
+          "Je",
+          "travaille",
+          "dans",
+          "un",
+          "bureau",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_37_2.mp3",
+        "en": "I work in an office.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th07_work"
+  },
+  {
+    "id": "s38",
+    "title": "Simplified Work & Study 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu aimes ton travail ?",
+        "gap_text": "Tu ___ ton travail ?",
+        "correct_verb": "aimes",
+        "scramble": [
+          "Tu",
+          "aimes",
+          "ton",
+          "travail",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_38_1.mp3",
+        "en": "Do you like your job?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, c'est intéressant.",
+        "gap_text": "Oui, c'___ intéressant.",
+        "correct_verb": "est",
+        "scramble": [
+          "Oui",
+          ",",
+          "c'est",
+          "intéressant",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_38_2.mp3",
+        "en": "Yes, it's interesting.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th07_work"
+  },
+  {
+    "id": "s39",
+    "title": "Simplified Work & Study 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu parles français au travail ?",
+        "gap_text": "Tu ___ français au travail ?",
+        "correct_verb": "parles",
+        "scramble": [
+          "Tu",
+          "parles",
+          "français",
+          "au",
+          "travail",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_39_1.mp3",
+        "en": "Do you speak French at work?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je parle un peu.",
+        "gap_text": "Oui, je ___ un peu.",
+        "correct_verb": "parle",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "parle",
+          "un",
+          "peu",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_39_2.mp3",
+        "en": "Yes, I speak a little.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th07_work"
+  },
+  {
+    "id": "s40",
+    "title": "Simplified Work & Study 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu as une réunion ?",
+        "gap_text": "Tu ___ une réunion ?",
+        "correct_verb": "as",
+        "scramble": [
+          "Tu",
+          "as",
+          "une",
+          "réunion",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_40_1.mp3",
+        "en": "Do you have a meeting?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, elle commence à dix heures.",
+        "gap_text": "Oui, elle ___ à dix heures.",
+        "correct_verb": "commence",
+        "scramble": [
+          "Oui",
+          ",",
+          "elle",
+          "commence",
+          "à",
+          "dix",
+          "heures",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_40_2.mp3",
+        "en": "Yes, it starts at ten o'clock.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th07_work"
+  },
+  {
+    "id": "s41",
+    "title": "Simplified Work & Study 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu cherches un emploi ?",
+        "gap_text": "Tu ___ un emploi ?",
+        "correct_verb": "cherches",
+        "scramble": [
+          "Tu",
+          "cherches",
+          "un",
+          "emploi",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_41_1.mp3",
+        "en": "Are you looking for a job?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je regarde les annonces.",
+        "gap_text": "Oui, je ___ les annonces.",
+        "correct_verb": "regarde",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "regarde",
+          "les",
+          "annonces",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_41_2.mp3",
+        "en": "Yes, I am looking at the ads.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th07_work"
+  },
+  {
+    "id": "s42",
+    "title": "Simplified Work & Study 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Ton patron est sympa ?",
+        "gap_text": "Ton patron ___ sympa ?",
+        "correct_verb": "est",
+        "scramble": [
+          "Ton",
+          "patron",
+          "est",
+          "sympa",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_42_1.mp3",
+        "en": "Is your boss nice?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, il est très gentil.",
+        "gap_text": "Oui, il ___ très gentil.",
+        "correct_verb": "est",
+        "scramble": [
+          "Oui",
+          ",",
+          "il",
+          "est",
+          "très",
+          "gentil",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_42_2.mp3",
+        "en": "Yes, he is very kind.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th07_work"
+  },
+  {
+    "id": "s43",
+    "title": "Simplified Leisure 1",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu fais du sport ?",
+        "gap_text": "Tu ___ du sport ?",
+        "correct_verb": "fais",
+        "scramble": [
+          "Tu",
+          "fais",
+          "du",
+          "sport",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_43_1.mp3",
+        "en": "Do you play sports?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je joue au tennis.",
+        "gap_text": "Oui, je ___ au tennis.",
+        "correct_verb": "joue",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "joue",
+          "au",
+          "tennis",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_43_2.mp3",
+        "en": "Yes, I play tennis.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th08_leisure"
+  },
+  {
+    "id": "s44",
+    "title": "Simplified Leisure 2",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu regardes un film ?",
+        "gap_text": "Tu ___ un film ?",
+        "correct_verb": "regardes",
+        "scramble": [
+          "Tu",
+          "regardes",
+          "un",
+          "film",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_44_1.mp3",
+        "en": "Are you watching a movie?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, je regarde une comédie.",
+        "gap_text": "Oui, je ___ une comédie.",
+        "correct_verb": "regarde",
+        "scramble": [
+          "Oui",
+          ",",
+          "je",
+          "regarde",
+          "une",
+          "comédie",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_44_2.mp3",
+        "en": "Yes, I am watching a comedy.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th08_leisure"
+  },
+  {
+    "id": "s45",
+    "title": "Simplified Leisure 3",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Où vas-tu ce weekend ?",
+        "gap_text": "Où ___-tu ce weekend ?",
+        "correct_verb": "vas",
+        "scramble": [
+          "Où",
+          "vas-tu",
+          "ce",
+          "weekend",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_45_1.mp3",
+        "en": "Where are you going this weekend?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Je vais à la plage.",
+        "gap_text": "Je ___ à la plage.",
+        "correct_verb": "vais",
+        "scramble": [
+          "Je",
+          "vais",
+          "à",
+          "la",
+          "plage",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_45_2.mp3",
+        "en": "I am going to the beach.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th08_leisure"
+  },
+  {
+    "id": "s46",
+    "title": "Simplified Leisure 4",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu lis ce livre ?",
+        "gap_text": "Tu ___ ce livre ?",
+        "correct_verb": "lis",
+        "scramble": [
+          "Tu",
+          "lis",
+          "ce",
+          "livre",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_46_1.mp3",
+        "en": "Are you reading this book?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, il est passionnant.",
+        "gap_text": "Oui, il ___ passionnant.",
+        "correct_verb": "est",
+        "scramble": [
+          "Oui",
+          ",",
+          "il",
+          "est",
+          "passionnant",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_46_2.mp3",
+        "en": "Yes, it is exciting.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th08_leisure"
+  },
+  {
+    "id": "s47",
+    "title": "Simplified Leisure 5",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu joues de la guitare ?",
+        "gap_text": "Tu ___ de la guitare ?",
+        "correct_verb": "joues",
+        "scramble": [
+          "Tu",
+          "joues",
+          "de",
+          "la",
+          "guitare",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_47_1.mp3",
+        "en": "Do you play guitar?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Non, je joue du piano.",
+        "gap_text": "Non, je ___ du piano.",
+        "correct_verb": "joue",
+        "scramble": [
+          "Non",
+          ",",
+          "je",
+          "joue",
+          "du",
+          "piano",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_47_2.mp3",
+        "en": "No, I play piano.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th08_leisure"
+  },
+  {
+    "id": "s48",
+    "title": "Simplified Leisure 6",
+    "messages": [
+      {
+        "role": "ask",
+        "text": "Tu aimes voyager ?",
+        "gap_text": "Tu ___ voyager ?",
+        "correct_verb": "aimes",
+        "scramble": [
+          "Tu",
+          "aimes",
+          "voyager",
+          "?"
+        ],
+        "tense": "present",
+        "audio": "audio_chat_48_1.mp3",
+        "en": "Do you like to travel?",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      },
+      {
+        "role": "reply",
+        "text": "Oui, j'aime visiter Paris.",
+        "gap_text": "Oui, j'___ visiter Paris.",
+        "correct_verb": "aime",
+        "scramble": [
+          "Oui",
+          ",",
+          "j'aime",
+          "visiter",
+          "Paris",
+          "."
+        ],
+        "tense": "present",
+        "audio": "audio_chat_48_2.mp3",
+        "en": "Yes, I like to visit Paris.",
+        "feedback": {
+          "error_tag": "",
+          "hint_text": "",
+          "explanation": ""
+        }
+      }
+    ],
+    "lastDate": "2000-01-01",
+    "level": 0,
+    "theme": "th08_leisure"
+  }
+]
